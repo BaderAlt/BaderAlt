@@ -27,4 +27,4 @@ JavaScript · Node.js · Express · React · Vite · Python · Django · HTML & 
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/bader-altalhi-273a84276) · [Portfolio](https://baderaltportfolio.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/baderaltalhi) · [Portfolio](https://baderaltportfolio.vercel.app)
